@@ -366,7 +366,7 @@
         <div class="s-head"><span class="s-num">04</span><h2>Who your TV connects to</h2></div>
         <p style="margin-bottom:26px">Hearth connects straight to the services you set up. None of them are run by us.</p>
         <div class="nots">
-          <div class="not"><span><strong>Your Home Assistant</strong>, using the address and token you gave it.</span></div>
+          <div class="not"><span><strong>Your Home Assistant</strong>, using the address and access token you paired with.</span></div>
           <div class="not"><span><strong>Your live TV source</strong>, using the addresses and any login you gave it. It sees what you play and when, under its own privacy policy. Hearth&rsquo;s requests to it include the app&rsquo;s name and version.</span></div>
           <div class="not"><span><strong>Channel logo sites</strong>, wherever your channel list says each logo lives.</span></div>
           <div class="not"><span><strong>Sites your dashboard loads</strong>, if you show your Home Assistant dashboard in Hearth. It is a web page and loads whatever it is built to load.</span></div>
@@ -379,7 +379,7 @@
           <div class="panel-body">
             <p>Hearth uses encrypted connections (HTTPS) where it can. These can be unencrypted:</p>
             <p><strong>Your home network.</strong> A Home Assistant at a local address often uses plain HTTP, and Hearth connects to it that way.</p>
-            <p><strong>Pairing.</strong> When you pair from your phone, the address and token go from your phone to the TV over plain HTTP on your home network. Pair on a network you trust.</p>
+            <p><strong>Pairing.</strong> Your phone opens a page on the TV over plain HTTP on your home network. If you sign in with Home Assistant, your password goes to Home Assistant, not to the TV, and Home Assistant gives the TV its own token, so signing in doesn&rsquo;t need a token from your phone. If you paste a token instead, it goes from your phone to the TV over plain HTTP. Pair on a network you trust.</p>
             <p><strong>Live TV servers you approve.</strong> Hearth tries an encrypted connection first when connecting to a provider, downloading a playlist or checking a guide address you enter. Before using plain HTTP for a provider, playlist, guide or channel, Hearth names the servers and asks for approval. Information sent without encryption, including addresses, any login details they contain and what you watch, can be seen by others on your network and by your internet provider. Approval covers only the named servers: one for a provider, up to three for a playlist, including its guide and channels. If a playlist exceeds that limit, channels on unapproved plain HTTP servers are left out.</p>
             <p><strong>Channel logos.</strong> Some logo sites have no encryption, so others on your network could see which channels you browse.</p>
           </div>
